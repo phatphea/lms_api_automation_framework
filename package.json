@@ -1,0 +1,20 @@
+{
+  "name": "playwright",
+  "version": "1.0.0",
+  "description": "Reusable Playwright API automation framework for the LMS API",
+  "main": "index.js",
+  "scripts": {
+    "test": "npm run test:unit && npm run test:api",
+    "test:api": "playwright test",
+    "test:unit": "node --test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12",
+    "dotenv": "^16.6.1"
+  }
+}

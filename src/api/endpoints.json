@@ -1,0 +1,357 @@
+{
+  "auth.login": {
+    "method": "POST",
+    "path": "auth/login",
+    "authRequired": false
+  },
+  "auth.register": {
+    "method": "POST",
+    "path": "auth/register",
+    "authRequired": true
+  },
+  "auth.update": {
+    "method": "PUT",
+    "path": "auth/updateUser",
+    "authRequired": true
+  },
+  "auth.changePassword": {
+    "method": "POST",
+    "path": "auth/changePassword",
+    "authRequired": true
+  },
+  "auth.refreshToken": {
+    "method": "GET",
+    "path": "auth/refreshToken",
+    "authRequired": true
+  },
+  "auth.handheldLogin": {
+    "method": "POST",
+    "path": "auth/handheldLogin",
+    "authRequired": false
+  },
+  "auth.voidUser": {
+    "method": "GET",
+    "path": "auth/voidUser",
+    "authRequired": true
+  },
+  "userGroup.listAllUsers": {
+    "method": "GET",
+    "path": "userGroup/listAllUsers",
+    "authRequired": true
+  },
+  "userGroup.createNew": {
+    "method": "POST",
+    "path": "userGroup/createNew",
+    "authRequired": true
+  },
+  "userGroup.listAllUserGroup": {
+    "method": "GET",
+    "path": "userGroup/listAllUserGroup",
+    "authRequired": true
+  },
+  "userGroup.getPermissionByGroupId": {
+    "method": "GET",
+    "path": "userGroup/getPermissionByGroupId",
+    "authRequired": true
+  },
+  "userGroup.listAllUserGroup2": {
+    "method": "GET",
+    "path": "userGroup/listAllUserGroup",
+    "authRequired": true
+  },
+  "userGroup.listAllUserGroupDetail": {
+    "method": "GET",
+    "path": "userGroup/listAllUserGroupDetail",
+    "authRequired": true
+  },
+  "userGroup.listAllPermissions": {
+    "method": "GET",
+    "path": "userGroup/listAllPermissions",
+    "authRequired": true
+  },
+  "userGroup.update": {
+    "method": "PUT",
+    "path": "userGroup/update",
+    "authRequired": true
+  },
+  "userGroup.deleteUserGroupById": {
+    "method": "DELETE",
+    "path": "userGroup/deleteUserGroupById",
+    "authRequired": true
+  },
+  "subSystem.createNew": {
+    "method": "POST",
+    "path": "subSystem/createNew",
+    "authRequired": true
+  },
+  "subSystem.update": {
+    "method": "PUT",
+    "path": "subSystem/update",
+    "authRequired": true
+  },
+  "subSystem.listAllSubSystem": {
+    "method": "GET",
+    "path": "subSystem/listAllSubSystem",
+    "authRequired": true
+  },
+  "subSystem.checkActivate": {
+    "method": "GET",
+    "path": "subSystem/checkActivate",
+    "authRequired": false
+  },
+  "subSystem.systemActivation": {
+    "method": "POST",
+    "path": "subSystem/systemActivation",
+    "authRequired": false
+  },
+  "subSystem.listStationNotInSubSystem": {
+    "method": "GET",
+    "path": "subSystem/listStationNotInSubSystem",
+    "authRequired": true
+  },
+  "subSystem.listStationInSubSystem": {
+    "method": "GET",
+    "path": "subSystem/listStationInSubSystem",
+    "authRequired": true
+  },
+  "subSystem.voidSubSystem": {
+    "method": "GET",
+    "path": "subSystem/voidSubSystem",
+    "authRequired": true
+  },
+  "subSystem.deleteById": {
+    "method": "DELETE",
+    "path": "subSystem/deleteById",
+    "authRequired": true
+  },
+  "subSystem.deleteManageSubSystem": {
+    "method": "POST",
+    "path": "subSystem/deleteManageSubSystem",
+    "authRequired": true
+  },
+  "zone.createNew": {
+    "method": "POST",
+    "path": "zone/createNew",
+    "authRequired": true
+  },
+  "zone.manageZoneUser": {
+    "method": "POST",
+    "path": "zone/manageZoneUser",
+    "authRequired": true
+  },
+  "zone.update": {
+    "method": "PUT",
+    "path": "zone/update",
+    "authRequired": true
+  },
+  "zone.listZones": {
+    "method": "GET",
+    "path": "zone/listZones",
+    "authRequired": true
+  },
+  "zone.deleteById": {
+    "method": "DELETE",
+    "path": "zone/deleteById",
+    "authRequired": true
+  },
+  "zone.listStationInZone": {
+    "method": "GET",
+    "path": "zone/listStationInZone",
+    "authRequired": true
+  },
+  "zone.listStationNotInZone": {
+    "method": "GET",
+    "path": "zone/listStationNotInZone",
+    "authRequired": true
+  },
+  "zone.listUserInZone": {
+    "method": "GET",
+    "path": "zone/listUserInZone",
+    "authRequired": true
+  },
+  "zone.listUserNotInZone": {
+    "method": "GET",
+    "path": "zone/listUserNotInZone",
+    "authRequired": true
+  },
+  "station.update": {
+    "method": "PUT",
+    "path": "station/update",
+    "authRequired": true
+  },
+  "station.listAll": {
+    "method": "GET",
+    "path": "station/listAll",
+    "authRequired": true
+  },
+  "station.manageDevice": {
+    "method": "POST",
+    "path": "station/manageDevice",
+    "authRequired": true
+  },
+  "station.getStationDetailById": {
+    "method": "GET",
+    "path": "station/getStationDetailById",
+    "authRequired": true
+  },
+  "station.getImageById": {
+    "method": "GET",
+    "path": "station/getImageById",
+    "authRequired": true
+  },
+  "station.deleteById": {
+    "method": "DELETE",
+    "path": "station/deleteByVpStartId",
+    "authRequired": true
+  },
+  "mcu.mcuModify": {
+    "method": "POST",
+    "path": "setting/mcuModify",
+    "authRequired": false
+  },
+  "mcu.getStationByVpStartId": {
+    "method": "GET",
+    "path": "setting/getStationByVpStartId",
+    "authRequired": false
+  },
+  "setting.modify": {
+    "method": "POST",
+    "path": "setting/modify",
+    "authRequired": true
+  },
+  "setting.listAllSetting": {
+    "method": "GET",
+    "path": "setting/listAllSetting",
+    "authRequired": true
+  },
+  "alarm.listAlarm": {
+    "method": "GET",
+    "path": "alarm/listAlarm",
+    "authRequired": true
+  },
+  "alarm.listAlarmEventFromToDate": {
+    "method": "POST",
+    "path": "alarm/listAlarmEventFromToDate",
+    "authRequired": true
+  },
+  "alarm.overCurrentReport": {
+    "method": "POST",
+    "path": "alarm/overCurrentReport",
+    "authRequired": true
+  },
+  "alarm.deleteById": {
+    "method": "DELETE",
+    "path": "alarm/deleteById",
+    "authRequired": true
+  },
+  "alarm.listCurrentWarning": {
+    "method": "GET",
+    "path": "alarm/listCurrentWarning",
+    "authRequired": false
+  },
+  "alarm.listCurrentWarningEventFromToDate": {
+    "method": "POST",
+    "path": "alarm/listCurrentWarningEventFromToDate",
+    "authRequired": true
+  },
+  "alarm.stationReport": {
+    "method": "POST",
+    "path": "alarm/stationReport",
+    "authRequired": true
+  },
+  "measure.monitoring": {
+    "method": "GET",
+    "path": "station/monitoring",
+    "authRequired": true
+  },
+  "measure.load": {
+    "method": "GET",
+    "path": "station/load",
+    "authRequired": true
+  },
+  "measure.analysis": {
+    "method": "GET",
+    "path": "station/analysis",
+    "authRequired": true
+  },
+  "measure.mapView": {
+    "method": "GET",
+    "path": "station/mapView",
+    "authRequired": true
+  },
+  "measure.stationReport": {
+    "method": "POST",
+    "path": "alarm/stationReport",
+    "authRequired": true
+  },
+  "eventLog.listEventLog": {
+    "method": "POST",
+    "path": "eventLog/listEventLog",
+    "authRequired": true
+  },
+  "eventLog.create": {
+    "method": "POST",
+    "path": "eventLog/create",
+    "authRequired": true
+  },
+  "eventLog.listStationLog": {
+    "method": "POST",
+    "path": "stationLog/listStationLog",
+    "authRequired": true
+  },
+  "eventLog.createStationLog": {
+    "method": "POST",
+    "path": "stationLog/create",
+    "authRequired": true
+  },
+  "eventLog.uploadErrorLog": {
+    "method": "POST",
+    "path": "eventLog/uploadErrorLog",
+    "authRequired": true
+  },
+  "eventLog.downloadErrorLog": {
+    "method": "GET",
+    "path": "eventLog/downloadErrorLog",
+    "authRequired": false
+  },
+  "notUse.mcuModifyTracking": {
+    "method": "POST",
+    "path": "setting/mcuModifyTracking",
+    "authRequired": false
+  },
+  "notUse.mcuModifyCurrentFeederSetting": {
+    "method": "POST",
+    "path": "setting/mcuModifyFeederName",
+    "authRequired": false
+  },
+  "notUse.mcuModifyAlarmSetting": {
+    "method": "POST",
+    "path": "setting/mcuModifyAlarmSetting",
+    "authRequired": false
+  },
+  "notUse.mcuModifyCurrentFeederSetting2": {
+    "method": "POST",
+    "path": "setting/mcuModifyCurrentFeederSetting",
+    "authRequired": false
+  },
+  "notUse.mcuModifyMeterSetting": {
+    "method": "POST",
+    "path": "setting/mcuModifyMeterSetting",
+    "authRequired": false
+  },
+  "notUse.mcuModifyInternetSetting": {
+    "method": "POST",
+    "path": "setting/mcuModifyInternetSetting",
+    "authRequired": false
+  },
+  "abnormal.listAbnormal": {
+    "method": "GET",
+    "path": "abnormal/listAbnormal",
+    "authRequired": true
+  },
+  "abnormal.listAbnormalEvent": {
+    "method": "POST",
+    "path": "abnormal/listAbnormalEvent",
+    "authRequired": true
+  }
+}
